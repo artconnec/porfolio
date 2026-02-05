@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Page Personnelle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">Mon Portfolio</h1>
+                <ul class="nav-links">
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#passion">Ma Passion</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section Héro -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Bienvenue sur mon site personnel</h1>
+            <p>Découvrez qui je suis et ce qui me passionne</p>
+            <button class="cta-button" onclick="afficherCv()">Cliquez-ici!</button>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>À Propos de Moi</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon"></div>
+                    <h3>Qui suis-je ?</h3>
+                    <p>Je suis une personne passionnée par l'apprentissage continu et le développement personnel. 
+                    Avec un parcours riche en expériences variées, j'aime relever de nouveaux défis et explorer 
+                    différents domaines pour élargir mes compétences et mes horizons.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="icon"></div>
+                    <h3>Mon Parcours</h3>
+                    <p>J'ai suivi une formation en développement web et en technologie de l'information. 
+                    Pendant mon apprentissage, j'ai acquis des compétences en programmation, en design et en gestion de projets. 
+                    Je continue à me développer et à apprendre de nouvelles technologies chaque jour.</p>
+                </div>
+
+                <div class="about-card">
+                    <div class="icon"></div>
+                    <h3>Mes Intérêts</h3>
+                    <p>Mes centres d'intérêt incluent :</p>
+                    <ul class="interests-list">
+                        <li> Développement web et design</li>
+                        <li> Lecture et apprentissage</li>
+                        <li> Jeux vidéo et gaming</li>
+                        <li> Sport et bien-être</li>
+                        <li> Créativité et arts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Ma Passion -->
+    <section id="passion" class="passion-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ma Passion</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="passion-content">
+                <div class="passion-text">
+                    <h3>Pourquoi le Web Development ?</h3>
+                    <p>
+                        Je suis passionné par le développement web parce qu'il me permet de créer des expériences 
+                        numériques qui peuvent améliorer la vie des gens. Chaque projet est une opportunité d'apprendre 
+                        quelque chose de nouveau et de résoudre des problèmes complexes de manière créative.
+                    </p>
+                    <p>
+                        Ce qui me fascine le plus, c'est la capacité à transformer une idée en un produit fonctionnel 
+                        que les utilisateurs peuvent utiliser et apprécier. Du design esthétique à la fonctionnalité robuste, 
+                        chaque élément compte et contribue à créer une meilleure expérience utilisateur.
+                    </p>
+                    <p>
+                        Je suis particulièrement intéressé par les technologies modernes comme le JavaScript, React, 
+                        et les frameworks progressifs qui permettent de créer des applications web performantes et responsives.
+                    </p>
+                </div>
+
+                <div class="passion-highlights">
+                    <h3>Ce qui m'inspire :</h3>
+                    <div class="highlight-item">
+                        <span class="highlight-icon"></span>
+                        <div>
+                            <h4>Innovation</h4>
+                            <p>Créer des solutions innovantes et penser en dehors des sentiers battus</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon"></span>
+                        <div>
+                            <h4>Collaboration</h4>
+                            <p>Travailler avec d'autres développeurs pour apprendre et créer ensemble</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon"></span>
+                        <div>
+                            <h4>Excellence</h4>
+                            <p>Repousser les limites et chercher la perfection dans chaque projet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Restez en Contact</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="contact-content">
+                <p>Je serais ravi d'entendre parler de vos projets et de vos idées.</p>
+                <div class="contact-buttons">
+                    <button class="contact-btn" onclick="afficherEmail()">
+                         Envoyer un Email
+                    </button>
+                    <button class="contact-btn" onclick="afficherSurprise()">
+                         Surprise !
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ma Page Personnelle. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
